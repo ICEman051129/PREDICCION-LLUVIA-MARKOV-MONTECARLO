@@ -1,0 +1,94 @@
+{
+  "semilla": 42,
+  "datos": {
+    "registros": 1255,
+    "fecha_inicio": "2023-01-01",
+    "fecha_fin": "2026-06-08",
+    "prcp_faltantes_imputados": 7,
+    "dias_entrenamiento": 1096,
+    "dias_validacion": 159
+  },
+  "umbrales_mm": {
+    "P33": 1.3,
+    "P66": 6.1
+  },
+  "frecuencia_estados_entrenamiento": [
+    817,
+    94,
+    92,
+    93
+  ],
+  "distribucion_estacionaria": [
+    0.7452054794520547,
+    0.08584474885844753,
+    0.0840182648401827,
+    0.08493150684931511
+  ],
+  "frecuencia_validacion": [
+    0.6289308176100629,
+    0.14465408805031446,
+    0.13836477987421383,
+    0.0880503144654088
+  ],
+  "brier": {
+    "markov": 0.17806883811914737,
+    "climatologia": 0.24810359890163625,
+    "persistencia": 0.23417721518987342,
+    "habilidad_vs_climatologia": 0.2822803098888341,
+    "transiciones": 158
+  },
+  "monte_carlo": {
+    "n_sim": 10000,
+    "horizonte": 90,
+    "estado_inicial": 0,
+    "media_dias_lluviosos": 22.74,
+    "desv_est": 6.591975835403332,
+    "error_estandar": 0.06591975835403333,
+    "ic95_media": [
+      22.610797273626094,
+      22.869202726373903
+    ],
+    "intervalo_simulacion_95": [
+      11.0,
+      36.0
+    ],
+    "prob_sequia_extrema": 0.0136,
+    "prob_mas_de_5_dias_fuertes": 0.6876,
+    "media_dias_fuertes": 7.5268
+  },
+  "contraste_2026_ene_mar": {
+    "dias_lluviosos_reales": 19,
+    "dias_fuertes_reales": 4,
+    "P_sim_menor_igual_real": 0.3286,
+    "dentro_intervalo_95": true
+  },
+  "rng": {
+    "chi_cuadrada": 15.924,
+    "gl": 19,
+    "p_valor": 0.662342655921045,
+    "autocorrelacion_rezago_1": 0.020033125259644954
+  },
+  "estacionalidad": {
+    "frecuencia_lluvia_ene_mar_entrenamiento": 0.033210332103321034,
+    "frecuencia_lluvia_modelo": 0.25479452054794527,
+    "frecuencia_mensual_entrenamiento": [
+      0.03225806451612903,
+      0.047058823529411764,
+      0.021505376344086023,
+      0.05555555555555555,
+      0.3010752688172043,
+      0.4444444444444444,
+      0.5376344086021505,
+      0.5268817204301075,
+      0.5222222222222223,
+      0.3118279569892473,
+      0.1111111111111111,
+      0.12903225806451613
+    ],
+    "dias_lluviosos_ene_mar_por_anio": {
+      "2023": 3,
+      "2024": 1,
+      "2025": 5
+    }
+  }
+}
