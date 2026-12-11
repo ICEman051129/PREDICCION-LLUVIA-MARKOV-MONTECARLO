@@ -80,7 +80,7 @@ jupyter notebook prediccion_lluvia_markov_montecarlo.ipynb
 2. En la primera celda, clona el repositorio e instala las dependencias:
 
    ```python
-   !git clone https://github.com/<tu-usuario>/prediccion-lluvia-markov-montecarlo.git
+   !git clone https://github.com/<ICEman051129>/prediccion-lluvia-markov-montecarlo.git
    %cd prediccion-lluvia-markov-montecarlo/notebooks
    !pip install -r ../requirements.txt
    ```
